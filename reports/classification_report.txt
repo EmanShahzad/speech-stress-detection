@@ -1,0 +1,10 @@
+Best model: Random Forest
+
+              precision    recall  f1-score   support
+
+Non-Stressed       0.98      0.96      0.97       548
+    Stressed       0.97      0.98      0.98       747
+
+    accuracy                           0.97      1295
+   macro avg       0.97      0.97      0.97      1295
+weighted avg       0.97      0.97      0.97      1295

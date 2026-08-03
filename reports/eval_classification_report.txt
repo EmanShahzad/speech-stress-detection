@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+Non-Stressed       1.00      0.99      0.99      2740
+    Stressed       0.99      1.00      1.00      3732
+
+    accuracy                           0.99      6472
+   macro avg       0.99      0.99      0.99      6472
+weighted avg       0.99      0.99      0.99      6472
